@@ -13,6 +13,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | ----------- | ---------------- | ------ | --------- |
 | 2A202603258 | Nguyễn Thành Đạt | P2     | Script đo cả lô (T3) & chạy sửa 4 lô hỏng (T4) |
 | 2A202604034 | Đỗ Thị Kim Oanh  | P3     | Nhật ký mở box và sửa (T4), báo cáo lỗi model & 4 phiếu lỗi (T5) |
+| 2A202603309 | Nguyễn Hải Nam   | P4     | Đo mốc đối chiếu (T1), Chấm QC 60 box & Bảng quyết định (T6) |
 
 ## Chia vòng
 
@@ -45,7 +46,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc           |            |
 | Phụ trách script: `batch_checks.py`, `fix_lot.py`                                 | Nguyễn Thành Đạt (P2) |
 | Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi |            |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md`                                |            |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md`                                | Nguyễn Hải Nam (P4) |
 | Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide                              |            |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
