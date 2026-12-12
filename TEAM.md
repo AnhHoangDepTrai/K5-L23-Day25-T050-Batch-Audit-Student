@@ -12,7 +12,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | MSSV        | Họ và tên        | Mã vai | Phần việc |
 | ----------- | ---------------- | ------ | --------- |
 | 2A202603258 | Nguyễn Thành Đạt | P2     | Script đo cả lô (T3) & chạy sửa 4 lô hỏng (T4) |
-| 2A202604034 | kimoanh          | P3     | Nhật ký mở box và sửa (T4), báo cáo lỗi model & 4 phiếu lỗi (T5) |
+| 2A202604034 | Đỗ Thị Kim Oanh  | P3     | Nhật ký mở box và sửa (T4), báo cáo lỗi model & 4 phiếu lỗi (T5) |
 
 ## Chia vòng
 
