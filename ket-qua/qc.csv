@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f59,p18,Cyclist,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,E6,nang,cam09 thấy thân cây trên dải phân cách bị đoán nhầm Cyclist
+lo1,s03f21,p3,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,E3,chinh,cam01 xe trắng sau biển xe buýt chỉ được bao nửa đầu l=2.98 m
+lo1,s03f21,p24,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo1,s03f21,p25,Cyclist,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo1,s03f49,p5,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,E6,nang,cam05 bụi cây trên dải phân cách bị đoán nhầm Car
+lo1,s03f49,p19,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,E6,nang,Tâm r=1.0 m tự bắt phản xạ mui xe thu dữ liệu (TK-1)
+lo1,s04f15,p2,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,E7,nhe,Cự ly xa 42.7 m tâm hơi lệch nhẹ so với cụm điểm
+lo1,s04f15,p11,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo1,s04f15,p25,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo1,s05f39,p1,Car,ed28e8d7509afd9216444cefba7cbcfb89dc1386c9af6748c8f7df011a8e927c,P1,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s01f05,p5,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E6,nang,cam07 gốc cây sơn trắng trên dải phân cách không có Cyclist
+lo2,s01f05,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s01f05,p19,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s01f44,p6,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E4,chinh,cam07 là người đi bộ trên vỉa hè bị gán nhầm Cyclist h=0.92 m
+lo2,s01f44,p31,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E6,nang,cam07 bụi cây ven đường ở 42.1 m bị gán nhầm Cyclist l=1.00 m
+lo2,s02f22,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s02f22,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,Chiều cao h=1.36 m hơi thấp nhẹ dưới ngưỡng 1.40 m Bảng 4.3
+lo2,s02f22,p16,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo2,s03f33,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,Chiều cao h=1.30 m ở 33.3 m hơi hụt nhẹ phần nóc
+lo2,s04f12,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,Chiều rộng w=1.63 m hơi hẹp nhẹ so với 1.70 m
+lo3,s01f33,p21,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E6,nang,cam09 tán cây trên dải phân cách bị đoán nhầm Car (TK-2)
+lo3,s03f14,p7,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E6,nang,cam05 tường rào ven đường ở 35.0 m không có Cyclist
+lo3,s03f14,p9,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo3,s03f14,p15,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E3,nhe,Car l=3.70 w=1.59 m hơi hụt nhẹ kích thước anchor model (TK-3)
+lo3,s03f14,p24,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E3,nhe,Car l=3.71 m hơi ngắn nhẹ 0.09 m dưới ngưỡng 3.80 m
+lo3,s03f45,p24,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo3,s03f45,p39,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo3,s04f59,p14,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s02f06,p3,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s02f06,p29,Cyclist,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s02f27,p15,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s03f52,p15,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s04f07,p1,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s04f07,p5,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s04f07,p8,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,E6,nang,cam08 vách tường sau xe nâu ở 34.9 m bị đoán nhầm Car
+lo4,s04f07,p15,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,E3,nhe,Sau nhân 1.1765 chiều rộng w=1.62 m còn hẹp nhẹ 0.08 m
+lo4,s04f07,p17,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s04f07,p21,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo4,s04f27,p4,Car,f0ffaa676e81d5ed0792108647887ea3387bc705da6273a75f1baaeb03656aa8,P4,E7,chinh,cam09 sedan đen ở xa 47.3 m ít điểm nên tâm box tụt về đuôi xe
+lo5,s01f18,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,nang,cam07 bụi cây trên dải phân cách bị model đoán nhầm Cyclist (TK-2)
+lo5,s01f40,p29,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,nang,cam08 thân cây thẳng đứng ở 7.0 m bị đoán nhầm Pedestrian
+lo5,s01f40,p31,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,nang,cam09 tán cây phía trên làn xe đạp bị đoán nhầm Car
+lo5,s02f33,p6,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,nang,cam06 bụi cây tối ở 43.6 m bị đoán nhầm Cyclist
+lo5,s04f13,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo5,s04f58,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo5,s04f58,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo5,s04f58,p22,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E3,nhe,Car w=1.66 h=1.37 m hơi hụt nhẹ dưới ngưỡng Bảng 4.3
+lo5,s05f19,p14,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E7,nhe,cam01 bị bồn cây che khuất một phần ở 22.9 m
+lo5,s05f19,p24,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,nang,cam01 bờ tường ven đường ở 46.1 m bị đoán nhầm Car
+lo5,s05f19,p25,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo5,s05f19,p30,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo6,s01f43,p32,Cyclist,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo6,s01f56,p30,Car,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,E3,nhe,cam06 ô tô nối đuôi ở 28.9 m bị che khuất nên l=3.60 m hơi ngắn
+lo6,s01f56,p31,Car,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,E6,nang,cam06 hàng cây sau mũi xe trắng bị đoán nhầm Car
+lo6,s01f56,p40,Car,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo6,s02f34,p10,Cyclist,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,OK,,"Khớp đám điểm LiDAR, độ cao mặt đường và hướng sau sửa"
+lo6,s03f57,p11,Car,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,E6,nang,cam05 bụi cây dải phân cách ở 41.8 m bị đoán nhầm Car
+lo6,s03f57,p35,Cyclist,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,E6,nang,cam09 thân cây ven đường ở 24.4 m bị đoán nhầm Cyclist
+lo6,s04f47,p15,Car,395ab69dc93741a37fb57ffe5f6e8c0a3ffd1920401e5da43742b3a6b92104d0,P4,E6,nang,Tâm r=0.9 m tự bắt phản xạ mui xe thu dữ liệu (TK-1)
